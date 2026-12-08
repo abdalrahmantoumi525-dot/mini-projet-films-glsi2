@@ -1,0 +1,17 @@
+.header {
+  background-color: #1e293b;
+  border-bottom: 1px solid #334155;
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+}
+
+.header-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #f43f5e;
+}
